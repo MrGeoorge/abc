@@ -1,0 +1,89 @@
+/* Основная структура страницы */
+body {
+    font-family: 'Open Sans', Arial, sans-serif;
+    background-color: #fafafa;
+    color: #333;
+    text-align: center;
+    padding-top: 50px;
+}
+
+/* Заголовок */
+h1 {
+    font-size: 36px;
+    color: #ff6347;
+    margin-bottom: 30px;
+}
+
+/* Поле ввода имени */
+input[type="text"] {
+    padding: 10px;
+    font-size: 16px;
+/* Основная структура страницы */
+body {
+    font-family: 'Open Sans', Arial, sans-serif;
+    background-color: #fafafa;
+    color: #333;
+    text-align: center;
+    padding-top: 50px;
+}
+
+/* Заголовок */
+h1 {
+    font-size: 36px;
+    color: #ff6347;
+    margin-bottom: 30px;
+}
+
+/* Поле ввода имени */
+input[type="text"] {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    width: 250px;
+    max-width: 100%; /* Для адаптивности */
+}
+
+/* Выпадающее меню выбора роли */
+select {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    width: 250px;
+    max-width: 100%; /* Для адаптивности */
+}
+
+/* Форма при наведении и фокусе */
+input[type="text"]:focus,
+select:focus {
+    outline: none;
+    border-color: #ff6347;
+    box-shadow: 0 0 5px rgba(255, 99, 71, 0.3); /* Мягкая подсветка */
+}
+
+/* Кнопка */
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #ff6347;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Эффект кнопки при наведении */
+button:hover {
+    background-color: #ee5535;
+}
+
+/* Контейнер для результатов */
+#output {
+    margin-top: 30px;
+    font-size: 24px;
+    color: #ff6347;
+}
